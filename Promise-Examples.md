@@ -1,32 +1,32 @@
 # Hello world
 ```php
-$promise = new Promise(function (): string {
-    return "Hello world";
-});
+$promise = new Promise(
+    function (): string {
+        return "Hello world";
+    }
+);
 
 $promise
-    ->then(function (string $response): void {
-        var_dump($response);
-    })
+    ->then(fn(string $response) => var_dump($response))
     ->settle();
 ```
 
 # JSON decoder
 ```php
-$promise = new Promise(function (): string {
-    return json_encode([
-        "name" => "john",
-        "lastName" => "smith",
-        "age" => 40
-    ]);
-});
+$promise = new Promise(
+    function (): string {
+        $person = [
+            "name" => "john",
+            "lastName" => "smith",
+            "age" => 40
+        ];
+
+        return json_encode($person);
+    }
+);
 
 $promise
-    ->then(function (string $response): array {
-        return json_decode($response, true);
-    })
-    ->then(function (array $response): void {
-        var_dump($response);
-    })
+    ->then(fn(string $response): array => json_decode($response, true))
+    ->then(fn(array $response) => var_dump($response))
     ->settle();
 ```
