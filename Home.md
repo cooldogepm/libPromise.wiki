@@ -1,1 +1,2 @@
-Welcome to the libPromise wiki!
+# libPromise
+A minimalistic implementation of [Promises](https://en.wikipedia.org/wiki/Futures_and_promises) for PHP.
