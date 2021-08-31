@@ -1,1 +1,2 @@
-Welcome to the libPromise wiki!
+# libPromise
+libPromise is an implementation of Promises in PHP
