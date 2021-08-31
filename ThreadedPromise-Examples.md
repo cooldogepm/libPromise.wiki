@@ -1,4 +1,4 @@
-# Coinbase API endpoint
+# Coinbase API endpoint fetcher
 ```php
 $pool = new PromisePool($this);
 
