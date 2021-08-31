@@ -3,10 +3,12 @@
 ```php
 $pool = new PromisePool($this);
 
-$promise = new ThreadedPromise(function (): string {
-    $request = Internet::getURL("https://api.coinbase.com/v2/currencies");
-    return $request->getBody();
-});
+$promise = new ThreadedPromise(
+    function (): string {
+        $request = Internet::getURL("https://api.coinbase.com/v2/currencies");
+        return $request->getBody();
+    }
+);
 
 $promise
     ->then(fn(string $response): array => json_decode($response, true))
