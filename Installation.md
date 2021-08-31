@@ -24,4 +24,3 @@ your_plugin
 ```
 
 - Place the `cooldogedev\libPromise` folder in your `src` directory.
-
